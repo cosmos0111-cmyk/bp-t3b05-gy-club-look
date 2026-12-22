@@ -13,7 +13,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(article, .content) :where(img[width][height]) { max-width:100%; height:auto; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="가양 클럽 룩북 활용 시 구글 인덱싱 속도 초고속 광회선 대역폭 최적화 체크리스트">
   <meta property="og:description" content="가양 클럽 룩북 데이터를 빠르게 배포하려면 웹 환경의 인덱싱 속도를 관리하는 기술이 핵심입니다. 사용자가 사이트에 접근할 때 느끼는 속도는 콘텐츠의 가치를 결정하는 척도가 되기도 합니다.">
   <meta property="og:type" content="website">
